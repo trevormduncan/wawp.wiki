@@ -5,3 +5,4 @@
 4. Write test cases
 5. Support utf-8 languages like appid 754350 and 385530 (iconv)
 6. Add more games and tags
+7. !addsteamgames to work with steam64id and name
