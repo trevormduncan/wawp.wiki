@@ -34,3 +34,21 @@ Obtain Discord API Bot Token
 1. Go to https://discordapp.com/developers/applications/me
 	a. Create a new app and bot user
 	b. Assign the bot Token value to discordapikey in config.json
+
+
+
+
+## Once finished, clone repository and install node modules
+
+```
+git clone https://github.com/sliptripfall/wawp.git .
+cd wawp
+npm install
+```
+
+## Prep Env
+Copy template files
+```
+cp config.json.example config.json
+cp serviceAccountKey.json.example serviceAccountKey.json
+```
