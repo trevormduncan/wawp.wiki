@@ -1,1 +1,92 @@
-todo
+# Player Instructions
+1. Find your Steam64id from here https://steamid.co/
+2. Add yourself to the bot
+```
+!addme <Steam64id>
+```
+3. Once added, popluate your steam games
+```
+!addsteamgames
+```
+4. Compare what games you have in common
+```
+!compare <your_username> <another player> <another player>
+```
+5. Who else plays?
+```
+!getplayers
+```
+6. Search for tags?
+```
+!searchtag 4p
+```
+7. Get all games? Leave off CSV to see JSON version
+```
+!getallgames csv
+```
+6. Add new tags? You can space separate, or comma separate tags
+```
+!addtags <appid> tag1,tag2,tag3,tag4
+```
+7. List all tags for a game? 
+```
+!gettags <appid>
+```
+8. Delete tags? You can space separate, or comma separate tags
+```
+!deletetags <appid> tag1 tag2 tag3 tag4
+```
+9. Play more than steam games? Add your games from the !getallgames output
+```
+!iplay <appid>
+```
+10. Update steam games for another player? Get their discordsnowflake through !getinfo
+```
+!seedgames <discordsnowflake>
+```
+11. Changed nick and are missing games? Update your name!
+```
+!updatename
+```
+12. Remove yourself from the database
+```
+!deleteme
+```
+
+
+# Troubleshooting
+1. Is the bot repsponding?
+```
+!ping
+```
+2. Are arguments returning correctly
+```
+!debug TestArg1 TestArg2
+```
+
+# Advanced
+
+1. Seed Database?
+```
+!seedgames
+```
+2. See a game missing? Add it:
+```
+!addgame <appid> <name>
+```
+3. Backup game database?
+```
+!backupgames
+```
+4. Restore backup?
+```
+!restoregames
+```
+5. Have wawp pretend to be a steam user with a large library
+```
+!pretendbot
+```
+6. Remove wawp from player list
+```
+!unpretendbot
+```
