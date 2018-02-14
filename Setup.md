@@ -1,4 +1,4 @@
-# PreReq
+## PreReq
 Create a GCP account and go to the dashboard. Instructions assume free account, given it covers deploying in GCP. It is possible to only have a free account (not enabled billing) and generate a bucket. This will work with just a bucket.
 
 1. https://console.cloud.google.com/home/dashboard
@@ -55,4 +55,18 @@ cp config.json.example config.json
 cp serviceAccountKey.json.example serviceAccountKey.json
 ```
 
+## Run bot
+Just start the script and it will take off
+```
+npm start
+```
 
+# Deploying in Google App Engine
+
+Go to App Engine, and start a Node.JS project - continue with your project.
+
+1. Open the cloud console
+2. git clone https://github.com/sliptripfall/wawp.git
+3. Clone and fill out config.json and serviceAccountKey.json
+4. Install dependencies through npm install
+5. Start the bot with npm start
