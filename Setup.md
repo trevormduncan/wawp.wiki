@@ -1,5 +1,5 @@
 # PreReq
-Create a GCP account and go to the dashboard.
+Create a GCP account and go to the dashboard. Instructions assume free account, given it covers deploying in GCP. It is possible to only have a free account (not enabled billing) and generate a bucket. This will work with just a bucket.
 
 1. https://console.cloud.google.com/home/dashboard
 2. On the top menu, click the drop down on My Project and select the + sign
@@ -11,7 +11,7 @@ Create a GCP account and go to the dashboard.
     
             i. "No, I'm not using them"
             ii. Click on "What credentials do I need"
-     4. Give the Service Account and name and assign 'Project' => 'Owner' as the permissoin
+     4. Give the Service Account and name and assign 'Project' => 'Owner' as the permission
      5. Click continue and save the file
      6. Resave this file in your project directory as 'serviceAccountKey.json'
 4. Select 'Storage' from the main menu, then transfer
@@ -19,10 +19,12 @@ Create a GCP account and go to the dashboard.
 	2. Select the folder icon with the + sign
 	3. Name your bucket, leave it Multi-Regional
    OR
-	1. Browse to bigtables/Datastore => Entities, you just need a bucket to be created.
+	1. Browse to bigtables/Datastore => Entities, you just need a bucket to be created
+   OR
+        1. If you enabled payment, hit create new bucket
 
 5. Once a bucket shows under Menu=>Storage=>Browse, assign the value to gcpstorageBucket in config.json
-	e.g. coral-sanctuary-xxxxx.appspot.com 
+	e.g. staging.coral-sanctuary-xxxxx.appspot.com 
 
 
 Obtain Steam API Key
@@ -38,7 +40,7 @@ Obtain Discord API Bot Token
 
 
 
-## Once finished, clone repository and install node modules
+# Once finished, clone repository and install node modules
 
 ```
 git clone https://github.com/sliptripfall/wawp.git .
@@ -47,8 +49,10 @@ npm install
 ```
 
 ## Prep Env
-Copy template files
+Copy template files, you should already have the details from the steps above
 ```
 cp config.json.example config.json
 cp serviceAccountKey.json.example serviceAccountKey.json
 ```
+
+
