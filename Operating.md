@@ -16,39 +16,55 @@
 ```
 !getplayers
 ```
-6. Search for tags?
+. What games do they own?
+```
+!getgames <name|discordsnowflake|steamid>
+```
+. What if they haven't added their stem games yet? (2 parter)
+```
+!getinfo <name>
+```
+then
+```
+!addsteamgames <discordsnowflake>
+```
+. Search for tags?
 ```
 !searchtag 4p
 ```
-7. Get all games? Leave off CSV to see JSON version
+. Get all games? Leave off CSV to see JSON version
 ```
 !getallgames csv
 ```
-6. Add new tags? You can space separate, or comma separate tags
+OR JSON
+```
+!getallgames
+```
+. Add new tags? You can space separate, or comma separate tags
 ```
 !addtags <appid> tag1,tag2,tag3,tag4
 ```
-7. List all tags for a game? 
+. List all tags for a game? 
 ```
 !gettags <appid>
 ```
-8. Delete tags? You can space separate, or comma separate tags
+. Delete tags? You can space separate, or comma separate tags
 ```
 !deletetags <appid> tag1 tag2 tag3 tag4
 ```
-9. Play more than steam games? Add your games from the !getallgames output
+. Play more non-steam games? Add your games from the !getallgames output
 ```
 !iplay <appid>
 ```
-10. Update steam games for another player? Get their discordsnowflake through !getinfo
+. Update steam games for another player? Get their discordsnowflake through !getinfo
 ```
 !seedgames <discordsnowflake>
 ```
-11. Changed nick and are missing games? Update your name!
+. Changed nick and are missing games? Update your name!
 ```
 !updatename
 ```
-12. Remove yourself from the database
+. Remove yourself from the database
 ```
 !deleteme
 ```
@@ -63,6 +79,8 @@
 ```
 !debug TestArg1 TestArg2
 ```
+3. Google Cloud storage throws "Anonymous caller does not have storage.objects.get access to..."
+This is normal on the first run, go back into cloud storage and share the files publicly from the checkbox
 
 # Advanced
 
