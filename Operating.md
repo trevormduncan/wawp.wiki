@@ -1,3 +1,6 @@
+## Join the test discord server
+ https://discord.gg/JegZUYb
+
 # Player Instructions
 * Find your Steam64id from here https://steamid.co/
 * Add yourself to the bot
